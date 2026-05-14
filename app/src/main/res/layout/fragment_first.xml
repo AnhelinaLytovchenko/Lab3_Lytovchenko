@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/editNum1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Число 1"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginBottom="8dp" />
+
+    <EditText
+        android:id="@+id/editNum2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Число 2"
+        android:inputType="numberDecimal|numberSigned"
+        android:layout_marginBottom="8dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Операція:"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <RadioGroup
+        android:id="@+id/radioGroupOps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginBottom="12dp">
+
+        <RadioButton
+            android:id="@+id/radioPlus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+ (Додати)" />
+
+        <RadioButton
+            android:id="@+id/radioMinus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="- (Відняти)" />
+
+        <RadioButton
+            android:id="@+id/radioMul"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="* (Множити)" />
+
+        <RadioButton
+            android:id="@+id/radioDiv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="/ (Ділити)" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnOk"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="OK" />
+
+    <Button
+        android:id="@+id/btnOpenHistory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Відкрити"
+        android:layout_marginTop="10dp" />
+
+</LinearLayout>
